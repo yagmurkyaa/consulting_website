@@ -1,0 +1,6 @@
+{
+  "name": "NOVA GROUP | Kurumsal Çözümler",
+  "description": "NOVA GROUP kurumsal web sitesi. Güvenilir, yenilikçi ve sürdürülebilir kurumsal yönetim, proje geliştirme ve stratejik danışmanlık çözümleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
